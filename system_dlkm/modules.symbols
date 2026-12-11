@@ -1,5 +1,6 @@
 # Aliases for symbols, used by symbol_request().
 alias symbol:usbnet_get_msglevel usbnet
+alias symbol:l2tp_tunnel_put l2tp_core
 alias symbol:__hci_cmd_sync_status bluetooth
 alias symbol:slhc_free slhc
 alias symbol:cdc_ncm_fill_tx_frame cdc_ncm
@@ -234,6 +235,7 @@ alias symbol:bt_err bluetooth
 alias symbol:usb_serial_claim_interface usbserial
 alias symbol:usbnet_disconnect usbnet
 alias symbol:wpan_phy_unregister ieee802154
+alias symbol:l2tp_session_put l2tp_core
 alias symbol:can_ethtool_op_get_ts_info_hwts can_dev
 alias symbol:l2tp_tunnel_register l2tp_core
 alias symbol:bt_procfs_init bluetooth

@@ -58,6 +58,7 @@
 /vendor/lib/modules/i3c-master-msm-geni.ko: /vendor/lib/modules/msm_gpi.ko
 /vendor/lib/modules/qcom_ramdump.ko:
 /vendor/lib/modules/mhi_dev_satellite.ko: /vendor/lib/modules/mhi.ko /vendor/lib/modules/pci-msm-drv.ko /vendor/lib/modules/pcie-pdc.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
+/vendor/lib/modules/mi_reclaim.ko:
 /vendor/lib/modules/msm-mmrm.ko:
 /vendor/lib/modules/cs35l43_dlkm.ko:
 /vendor/lib/modules/audio_pkt_dlkm.ko: /vendor/lib/modules/audpkt_ion_dlkm.ko /vendor/lib/modules/spf_core_dlkm.ko /vendor/lib/modules/gpr_dlkm.ko /vendor/lib/modules/snd_event_dlkm.ko /vendor/lib/modules/q6_notifier_dlkm.ko /vendor/lib/modules/q6_pdr_dlkm.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
@@ -74,8 +75,10 @@
 /vendor/lib/modules/mpam.ko:
 /vendor/lib/modules/spi-msm-geni.ko:
 /vendor/lib/modules/swr_ctrl_dlkm.ko: /vendor/lib/modules/spf_core_dlkm.ko /vendor/lib/modules/gpr_dlkm.ko /vendor/lib/modules/snd_event_dlkm.ko /vendor/lib/modules/q6_notifier_dlkm.ko /vendor/lib/modules/q6_pdr_dlkm.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/swr_dlkm.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
+/vendor/lib/modules/dynamic_readahead.ko:
 /vendor/lib/modules/rmnet_mem.ko:
 /vendor/lib/modules/coresight-csr.ko: /vendor/lib/modules/coresight.ko
+/vendor/lib/modules/os_cpu_perf_actuator.ko:
 /vendor/lib/modules/qti_qmi_cdev.ko: /vendor/lib/modules/qmi_helpers.ko
 /vendor/lib/modules/ubwcp.ko:
 /vendor/lib/modules/altmode-glink.ko: /vendor/lib/modules/pmic_glink.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
@@ -108,6 +111,7 @@
 /vendor/lib/modules/qmi_helpers.ko:
 /vendor/lib/modules/xm_ispv4_ionmap.ko: /vendor/lib/modules/xm_ispv4_pcie.ko /vendor/lib/modules/xm_ispv4_ctrl.ko /vendor/lib/modules/xm_ispv4_regops.ko /vendor/lib/modules/pci-msm-drv.ko /vendor/lib/modules/pcie-pdc.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/cpufreq_stats_scmi_v2.ko:
+/vendor/lib/modules/rss_monitor.ko:
 /vendor/lib/modules/qti-glink-adc.ko: /vendor/lib/modules/pmic_glink.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/frpc-adsprpc.ko: /vendor/lib/modules/qcom_ramdump.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/qcom-pon.ko: /vendor/lib/modules/reboot-mode.ko
@@ -133,7 +137,6 @@
 /vendor/lib/modules/msm-eva.ko: /vendor/lib/modules/frpc-adsprpc.ko /vendor/lib/modules/synx-driver.ko /vendor/lib/modules/ipclite.ko /vendor/lib/modules/llcc-qcom.ko /vendor/lib/modules/msm-mmrm.ko /vendor/lib/modules/qcom_ramdump.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/rproc_qcom_common.ko: /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/stub_dlkm.ko:
-/vendor/lib/modules/miwill.ko:
 /vendor/lib/modules/rmnet_ctl.ko: /vendor/lib/modules/ipam.ko /vendor/lib/modules/usb_f_gsi.ko /vendor/lib/modules/dwc3-msm.ko /vendor/lib/modules/repeater.ko /vendor/lib/modules/redriver.ko /vendor/lib/modules/rmnet_mem.ko /vendor/lib/modules/gsim.ko /vendor/lib/modules/wcd_usbss_i2c.ko /vendor/lib/modules/ucsi_glink.ko /vendor/lib/modules/pmic_glink.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/phy-msm-snps-eusb2.ko: /vendor/lib/modules/repeater.ko
 /vendor/lib/modules/ipclite.ko:
@@ -291,6 +294,7 @@
 /vendor/lib/modules/coresight-cti.ko: /vendor/lib/modules/coresight.ko
 /vendor/lib/modules/wcd9xxx_dlkm.ko: /vendor/lib/modules/audio_prm_dlkm.ko /vendor/lib/modules/spf_core_dlkm.ko /vendor/lib/modules/gpr_dlkm.ko /vendor/lib/modules/snd_event_dlkm.ko /vendor/lib/modules/q6_notifier_dlkm.ko /vendor/lib/modules/q6_pdr_dlkm.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/f_fs_ipc_log.ko:
+/vendor/lib/modules/mi_mtmr.ko:
 /vendor/lib/modules/tlv320aic3x_dlkm.ko:
 /vendor/lib/modules/wlan_firmware_service.ko: /vendor/lib/modules/qmi_helpers.ko
 /vendor/lib/modules/cpucp_log.ko:

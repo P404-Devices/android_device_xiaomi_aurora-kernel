@@ -69,6 +69,8 @@ iommu-logger.ko
 qti-regmap-debugfs.ko
 zram.ko
 mi_power.ko
+node_cache.ko
+mi_wq_dynamic_priority.ko
 hwid.ko
 qcom-i2c-pmic.ko
 qcom-spmi-pmic.ko
@@ -111,7 +113,6 @@ icc-test.ko
 mi_memory.ko
 ufs_ffu.ko
 dump_display.ko
-kshrink_slabd.ko
 io_monitor.ko
 mi_schedule.ko
 metis.ko

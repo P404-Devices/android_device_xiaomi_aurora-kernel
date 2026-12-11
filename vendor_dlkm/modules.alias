@@ -536,7 +536,6 @@ alias of:N*T*Cqcom,pineapple-cvp msm_eva
 alias of:N*T*Cqcom,pineapple-cvpC* msm_eva
 alias of:N*T*Cqcom,cliffs-cvp msm_eva
 alias of:N*T*Cqcom,cliffs-cvpC* msm_eva
-alias rtnl-link-miwill miwill
 alias of:N*T*Cqcom,usb-snps-eusb2-phy phy_msm_snps_eusb2
 alias of:N*T*Cqcom,usb-snps-eusb2-phyC* phy_msm_snps_eusb2
 alias of:N*T*Cqcom,ipclite ipclite
